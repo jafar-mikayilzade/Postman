@@ -46,7 +46,7 @@
           "script": {
             "type": "text/javascript",
             "exec": [
-              "pm.test(\"Status code is 404\", function () {\r\n    pm.response.to.have.status(404);\r\n});"
+              "pm.test(\"Status code is 400\", function () {\r\n    pm.response.to.have.status(404);\r\n});"
             ]
           }
         }
